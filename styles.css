@@ -81,7 +81,9 @@ h1 em, h2 em { color: #638553; font-weight: 500; }
 .button-outline { border-color: #a9b5a5; color: var(--green); }
 .button-outline:hover { background: #e8eee1; }
 .action-list { padding-bottom: 96px; }
-.action-row { display: grid; grid-template-columns: 55px 1fr 45px; gap: 26px; align-items: start; padding: 30px 0 31px; border-top: 1px solid var(--line); }
+.action-row { display: grid; grid-template-columns: 55px 1fr 45px; gap: 26px; align-items: start; padding: 30px 14px 31px; border-top: 1px solid var(--line); transition: background-color .18s ease; }
+.action-row:nth-child(even) { background: #f0f2e9; }
+.action-row:hover { background: #e8eee1; }
 .action-row:last-child { border-bottom: 1px solid var(--line); }
 .action-index { padding-top: 3px; color: #718b5e; font-family: var(--display); font-size: 24px; }
 .action-row h2 { margin-bottom: 8px; font-family: var(--display); font-size: 26px; font-weight: 500; }
